@@ -1,0 +1,6 @@
+{
+  "label": "XK-SDL2-640x480",
+  "icon": "icon.png",
+  "launch": "launch.sh",
+  "description": "Testing a 640x480 png"
+}
